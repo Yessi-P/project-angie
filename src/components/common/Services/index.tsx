@@ -1,3 +1,5 @@
+import video from "../../../assets/video.mp4";
+
 const Services = () => {
   return (
     <div className=" bg-indigo-300 pb-8 justify-center w-screen ">
@@ -14,8 +16,8 @@ const Services = () => {
       </p>
 
       <div className="flex justify-center items-center  p-4">
-        <video
-          src="/src/assets/video.mp4"
+         <video
+          src={video}
           controls
           className="rounded-lg sm:h-96 sm:w-96 h-52 w-52"
         />
