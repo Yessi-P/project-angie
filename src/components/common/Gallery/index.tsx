@@ -1,91 +1,61 @@
+import de from "../../../assets/de.png";
+import diseño1 from "../../../assets/diseño1.png";
+import diseño2 from "../../../assets/diseño2.png";
+import diseño3 from "../../../assets/diseño3.png";
+import d1 from "../../../assets/d1.png";
+import d2 from "../../../assets/d2.png";
+import d3 from "../../../assets/d3.png";
+import d4 from "../../../assets/d4.png";
+import d5 from "../../../assets/d5.png";
+import d6 from "../../../assets/d6.png";
+import d7 from "../../../assets/d7.png";
+import d8 from "../../../assets/d8.png";
+import d9 from "../../../assets/d9.png";
+import d10 from "../../../assets/d10.png";
+import d11 from "../../../assets/d11.png";
+import d12 from "../../../assets/d12.png";
+import d13 from "../../../assets/d13.png";
+import d14 from "../../../assets/d14.png";
+import d15 from "../../../assets/d15.png";
+import d16 from "../../../assets/d16.png";
+import d17 from "../../../assets/d17.png";
+import d18 from "../../../assets/d18.png";
+import d19 from "../../../assets/d19.png";
+import d20 from "../../../assets/d20.png";
+import d21 from "../../../assets/d21.png";
+import d22 from "../../../assets/d22.png";
+import d23 from "../../../assets/d23.png";
+
+
 export const Gallery = () => {
-  const data = [
-    {
-      imageLink: "/src/assets/de.png",
-    },
-    {
-      imageLink: "/src/assets/diseño1.png",
-    },
-    {
-      imageLink: "/src/assets/diseño2.png",
-    },
-    {
-      imageLink: "/src/assets/diseño3.png",
-    },
-    {
-      imageLink: "/src/assets/d1.png",
-    },
-    {
-      imageLink: "/src/assets/d2.png",
-    },
-    {
-      imageLink: "/src/assets/d3.png",
-    },
-    {
-      
-      imageLink: "/src/assets/d4.png",
-    },
-     {
-      imageLink: "/src/assets/d5.png",
-    },
-    {
-      imageLink: "/src/assets/d6.png",
-    },
-    {
-      imageLink: "/src/assets/d7.png",
-    },
-    {
-      
-      imageLink: "/src/assets/d8.png",
-    },
-     {
-      imageLink: "/src/assets/d9.png",
-    },
-    {
-      imageLink: "/src/assets/d10.png",
-    },
-    {
-      imageLink: "/src/assets/d11.png",
-    },
-    {
-      
-      imageLink: "/src/assets/d12.png",
-    },
-     {
-      imageLink: "/src/assets/d13.png",
-    },
-    {
-      imageLink: "/src/assets/d14.png",
-    },
-    {
-      imageLink: "/src/assets/d15.png",
-    },
-    {
-      
-      imageLink: "/src/assets/d16.png",
-    },
-     {
-      imageLink: "/src/assets/d17.png",
-    },
-    {
-      imageLink: "/src/assets/d18.png",
-    },
-    {
-      imageLink: "/src/assets/d19.png",
-    },
-    {
-      
-      imageLink: "/src/assets/d20.png",
-    },
-     {
-      imageLink: "/src/assets/d21.png",
-    },
-    {
-      imageLink: "/src/assets/d22.png",
-    },
-     {
-      imageLink: "/src/assets/d23.png",
-    },
+ const data = [
+  { imageLink: de },
+  { imageLink: diseño1 },
+  { imageLink: diseño2 },
+  { imageLink: diseño3 },
+  { imageLink: d1 },
+  { imageLink: d2 },
+  { imageLink: d3 },
+  { imageLink: d4 },
+  { imageLink: d5 },
+  { imageLink: d6 },
+  { imageLink: d7 },
+  { imageLink: d8 },
+  { imageLink: d9 },
+  { imageLink: d10 },
+  { imageLink: d11 },
+  { imageLink: d12 },
+  { imageLink: d13 },
+  { imageLink: d14 },
+  { imageLink: d15 },
+  { imageLink: d16 },
+  { imageLink: d17 },
+  { imageLink: d18 },
+  { imageLink: d19 },
+  { imageLink: d20 },
+  { imageLink: d21 },
+  { imageLink: d22 },
+  { imageLink: d23 },
   ];
 
 return (
